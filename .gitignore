@@ -1,0 +1,52 @@
+# Personal EEG recordings
+**/abhay1_EEG.csv
+**/Apurva 1_EEG.csv
+
+# Prediction logs
+**/*prediction_logs.csv
+
+# Raw EEG datasets
+*.edf
+*.bdf
+
+# Demo dataset samples
+eeg_demo_samples/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.tmp
+*.log
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+# Extracted EEG test windows
+xai_test_windows/
+
+# Duplicate backup script
+eeg_app_backup.py

@@ -1,0 +1,4 @@
+dataset,n_seizure_windows,logit_original,logit_drop_gradcam,logit_drop_random,windows_where_gradcam_beats_random
+CHB-MIT,100,-1.0889,2.4975,2.2798,59.0
+Siena,100,3.3534,3.5424,1.8382,87.0
+Bonn,75,10.2771,0.2626,-0.4439,63.0
